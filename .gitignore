@@ -3,3 +3,6 @@ dist
 coverage
 *.local
 .DS_Store
+tsconfig.app.tsbuildinfo
+tsconfig.node.tsbuildinfo
+*.tsbuildinfo
